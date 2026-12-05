@@ -17,7 +17,7 @@ cask "cpubar" do
 
   app "CPUBar.app"
 
-  uninstall quit: "local.cpubar"
+  uninstall quit: "cz.decosoft.cpubar"
 
-  zap trash: "~/Library/Preferences/local.cpubar.plist"
+  zap trash: "~/Library/Preferences/cz.decosoft.cpubar.plist"
 end
