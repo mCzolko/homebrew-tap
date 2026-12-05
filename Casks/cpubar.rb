@@ -1,6 +1,6 @@
 cask "cpubar" do
-  version "1.0.0"
-  sha256 "52f317020356f1fcbc8c232dfabdd4c7263c93054f8b0cac026ddfe2acddc91f"
+  version "1.0.1"
+  sha256 "f14b6721c32d685b3dbc8b5bccc6ba48134070c8405a27b7e0a071bbf838aaed"
 
   url "https://github.com/mCzolko/CPUBar/releases/download/v#{version}/CPUBar-#{version}.dmg"
   name "CPUBar"
