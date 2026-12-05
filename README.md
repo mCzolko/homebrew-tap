@@ -1,7 +1,9 @@
 # mCzolko's Homebrew tap
 
 ```sh
-brew install mczolko/tap/cpubar
+brew tap mczolko/tap
+brew trust mczolko/tap   # Homebrew only loads casks from taps you trust
+brew install --cask cpubar
 ```
 
 | Cask | Description |
